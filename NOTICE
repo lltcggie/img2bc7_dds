@@ -1,0 +1,26 @@
+img2bc7_dds incorporates third-party software. The required attribution
+notices are reproduced below.
+
+================================================================================
+Basis Universal
+================================================================================
+
+Basis Universal(TM) Supercompressed GPU Texture Compression Library
+
+Copyright (c) 2016-2026 Binomial LLC.
+All rights reserved except as granted under the Apache 2.0 license
+(https://github.com/BinomialLLC/basis_universal/blob/master/LICENSE).
+"Basis Universal" is a trademark of Binomial LLC.
+
+The Basis Universal library, example, and tool source code falls under the
+Apache 2.0 license, unless otherwise explicitly indicated. The full license
+text is included in this distribution as LICENSE-APACHE-2.0.txt.
+
+This software, documentation and specifications are provided "as is",
+without warranty of any kind (see Apache 2.0 sections 7-8).
+
+This distribution bundles only the Basis Universal transcoder sources
+(transcoder/basisu_transcoder.* and supporting tables/headers). The transcoder
+is compiled with BASISD_SUPPORT_KTX2=0 and BASISD_SUPPORT_KTX2_ZSTD=0, so no
+Zstd, tinyexr, qoi, or tinydds code from the Basis Universal repository is
+included in the resulting binary.
